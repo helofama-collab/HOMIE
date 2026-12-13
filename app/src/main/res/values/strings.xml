@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Homie</string>
+
+    <!-- Pestañas -->
+    <string name="tab_search">Buscar</string>
+    <string name="tab_saved">Guardadas</string>
+    <string name="tab_messages">Mensajes</string>
+    <string name="tab_profile">Perfil</string>
+    <plurals name="cd_unread">
+        <item quantity="one">%1$d mensaje sin leer</item>
+        <item quantity="other">%1$d mensajes sin leer</item>
+    </plurals>
+
+    <!-- Comunes -->
+    <string name="cd_back">Volver</string>
+    <string name="cd_save">Guardar vivienda</string>
+    <string name="cd_unsave">Quitar de guardadas</string>
+    <string name="per_month">al mes</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="done">Listo</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Fechas -->
+    <string-array name="months_full">
+        <item>enero</item>
+        <item>febrero</item>
+        <item>marzo</item>
+        <item>abril</item>
+        <item>mayo</item>
+        <item>junio</item>
+        <item>julio</item>
+        <item>agosto</item>
+        <item>septiembre</item>
+        <item>octubre</item>
+        <item>noviembre</item>
+        <item>diciembre</item>
+    </string-array>
+    <string-array name="months_capitalized">
+        <item>Enero</item>
+        <item>Febrero</item>
+        <item>Marzo</item>
+        <item>Abril</item>
+        <item>Mayo</item>
+        <item>Junio</item>
+        <item>Julio</item>
+        <item>Agosto</item>
+        <item>Septiembre</item>
+        <item>Octubre</item>
+        <item>Noviembre</item>
+        <item>Diciembre</item>
+    </string-array>
+    <string name="date_day_month">%1$d de %2$s</string>
+
+    <!-- Pantalla 1: requisitos -->
+    <string name="req_hello">Hola, %1$s</string>
+    <string name="req_intro">Dinos qué necesitas y solo te enseñaremos las viviendas que encajan contigo.</string>
+    <string name="req_rent">Alquilar</string>
+    <string name="req_buy">Comprar</string>
+    <string name="req_where">¿Dónde quieres vivir?</string>
+    <string name="req_add_zone">Zona</string>
+    <string name="req_budget">Presupuesto máximo</string>
+    <string name="req_budget_month">%1$s al mes</string>
+    <string name="cd_budget_slider">Presupuesto máximo</string>
+    <string name="req_lives_with">Vivo con</string>
+    <string name="companion_dog">Un perro</string>
+    <string name="companion_cat">Un gato</string>
+    <string name="companion_kids">Niños</string>
+    <string name="req_need">Necesito</string>
+    <string name="need_elevator">Ascensor</string>
+    <string name="need_ground">Planta baja</string>
+    <string name="need_bath">Baño adaptado</string>
+    <string name="req_deposit">Fianza que puedo pagar</string>
+    <string name="deposit_one">1 mes</string>
+    <string name="deposit_two">2 meses</string>
+    <string name="deposit_more">Más de 2</string>
+    <string name="req_move_in">¿Cuándo quieres entrar?</string>
+    <string name="move_asap">Lo antes posible</string>
+    <plurals name="req_cta">
+        <item quantity="one">Ver la vivienda que encaja</item>
+        <item quantity="other">Ver las %1$d viviendas que encajan</item>
+    </plurals>
+    <string name="req_cta_none">Ninguna vivienda encaja todavía</string>
+
+    <!-- Diálogo de zonas -->
+    <string name="zones_title">¿Dónde quieres vivir?</string>
+    <string name="zones_hint">Si no eliges ninguna, buscaremos en todas las zonas.</string>
+
+    <!-- Pantalla 2: resultados -->
+    <plurals name="results_title">
+        <item quantity="one">%1$d vivienda encaja contigo</item>
+        <item quantity="other">%1$d viviendas encajan contigo</item>
+    </plurals>
+    <string name="results_none_title">Ninguna vivienda encaja… todavía</string>
+    <string name="results_none_body">No te enseñamos viviendas que no cumplen lo que necesitas. Prueba a cambiar algún requisito: Homie te avisará en cuanto aparezca una que encaje.</string>
+    <string name="results_raise_budget">Subir el presupuesto a %1$s</string>
+    <string name="results_edit">Cambiar requisitos</string>
+    <string name="cd_map">Ver en el mapa</string>
+    <string name="cd_list">Ver en lista</string>
+    <string name="cd_filters">Cambiar requisitos</string>
+    <string name="map_hint">Toca un precio para ver la vivienda</string>
+    <string name="chip_budget">Hasta %1$s</string>
+    <string name="chip_dog">Con perro</string>
+    <string name="chip_cat">Con gato</string>
+    <string name="chip_kids">Con niños</string>
+    <string name="chip_deposit_one">Fianza de 1 mes</string>
+    <string name="chip_deposit_two">Fianza de 2 meses</string>
+    <string name="chip_deposit_more">Cualquier fianza</string>
+    <string name="chip_move_in">Desde el %1$s</string>
+    <string name="chip_all_zones">Todas las zonas</string>
+    <string name="match_badge">Encaja al %1$s</string>
+
+    <!-- Etiquetas de las tarjetas -->
+    <string name="tag_dogs">Admite perros</string>
+    <string name="tag_cats">Admite gatos</string>
+    <string name="tag_elevator">Ascensor</string>
+    <string name="tag_ground">Planta baja</string>
+    <string name="tag_bath">Baño adaptado</string>
+    <string name="tag_parking">Garaje</string>
+    <string name="tag_owner_verified">Propietario verificado</string>
+    <string name="tag_agency_verified">Inmobiliaria verificada</string>
+    <string name="tag_no_longer_matches">Ya no encaja</string>
+
+    <!-- Títulos de las viviendas -->
+    <string name="type_flat">Piso</string>
+    <string name="type_penthouse">Ático</string>
+    <string name="type_studio">Estudio</string>
+    <string name="type_house">Casa</string>
+    <plurals name="bedrooms">
+        <item quantity="one">%1$d habitación</item>
+        <item quantity="other">%1$d habitaciones</item>
+    </plurals>
+    <string name="listing_title">%1$s de %2$s</string>
+    <string name="listing_card_subtitle">%1$s, %2$s</string>
+    <string name="listing_detail_subtitle">%1$s en %2$s</string>
+    <string name="location_with_town">%1$s, %2$s</string>
+
+    <!-- Pantalla 3: ficha -->
+    <plurals name="stat_rooms">
+        <item quantity="one">habitación</item>
+        <item quantity="other">habitaciones</item>
+    </plurals>
+    <plurals name="stat_baths">
+        <item quantity="one">baño</item>
+        <item quantity="other">baños</item>
+    </plurals>
+    <string name="stat_area">superficie</string>
+    <string name="stat_energy">energía</string>
+    <string name="area_m2">%1$d m²</string>
+    <string name="why_title">Por qué encaja contigo</string>
+    <string name="why_not_title">Ya no encaja con tus requisitos</string>
+    <string name="why_not_body">La guardaste antes de cambiar lo que buscas. Puedes seguir viéndola y escribir al anunciante.</string>
+    <string name="reason_budget">Dentro de tu presupuesto (%1$s)</string>
+    <string name="reason_dogs">Admite perros</string>
+    <string name="reason_dogs_kg">Admite perros de hasta %1$d kg</string>
+    <string name="reason_cats">Admite gatos</string>
+    <plurals name="reason_kids">
+        <item quantity="one">%1$d habitación para la familia</item>
+        <item quantity="other">%1$d habitaciones para la familia</item>
+    </plurals>
+    <string name="reason_elevator">Tiene ascensor</string>
+    <string name="reason_ground">Está en planta baja, sin escaleras</string>
+    <string name="reason_bath">Tiene baño adaptado</string>
+    <plurals name="reason_deposit">
+        <item quantity="one">Fianza de %1$d mes</item>
+        <item quantity="other">Fianza de %1$d meses</item>
+    </plurals>
+    <string name="reason_available">Disponible a partir del %1$s</string>
+    <string name="reason_available_now">Disponible ya</string>
+    <plurals name="hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <string name="contact_owner_line">Identidad verificada. Suele responder en %1$s.</string>
+    <string name="contact_agency_line">Inmobiliaria verificada. Suele responder en %1$s.</string>
+    <string name="detail_write">Escribir a %1$s</string>
+    <string name="detail_about">Sobre la vivienda</string>
+    <string name="detail_accessibility">Accesibilidad</string>
+    <string name="acc_elevator">Ascensor</string>
+    <string name="acc_floor">Planta</string>
+    <string name="acc_floor_ground">Baja</string>
+    <string name="acc_floor_n">%1$dª</string>
+    <string name="acc_doors">Anchura de las puertas</string>
+    <string name="acc_doors_cm">%1$d cm</string>
+    <string name="acc_bath">Baño adaptado</string>
+    <string name="acc_parking">Aparcamiento</string>
+    <string name="detail_conditions">Condiciones del anunciante</string>
+    <string name="cond_dogs">Perros</string>
+    <string name="cond_dogs_kg">Hasta %1$d kg</string>
+    <string name="cond_cats">Gatos</string>
+    <string name="cond_deposit">Fianza</string>
+    <plurals name="months_count">
+        <item quantity="one">%1$d mes</item>
+        <item quantity="other">%1$d meses</item>
+    </plurals>
+    <string name="cond_available">Disponible</string>
+    <string name="cond_now">Ya</string>
+
+    <!-- Guardadas -->
+    <string name="saved_title">Guardadas</string>
+    <string name="saved_empty_title">Aún no has guardado ninguna vivienda</string>
+    <string name="saved_empty_body">Toca el corazón de una vivienda para tenerla siempre a mano y compararla con otras.</string>
+    <string name="saved_go_search">Buscar viviendas</string>
+
+    <!-- Mensajes -->
+    <string name="messages_title">Mensajes</string>
+    <string name="messages_empty_title">Todavía no tienes conversaciones</string>
+    <string name="messages_empty_body">Cuando escribas a un propietario o a una inmobiliaria, la conversación aparecerá aquí. Sin llamadas y sin dar tu teléfono.</string>
+    <string name="chat_hint">Escribe un mensaje…</string>
+    <string name="cd_send">Enviar</string>
+    <string name="chat_draft">Hola, %1$s. Me interesa la vivienda de %2$s. ¿Podría visitarla?</string>
+    <string name="chat_safety">Homie nunca te pedirá dinero por adelantado en el chat. Paga la fianza solo al firmar el contrato.</string>
+    <string name="chat_reply_first">¡Hola, %1$s! Gracias por escribir. Claro que sí, ¿te viene bien el jueves a las 18:00?</string>
+    <string name="chat_reply_next">Perfecto, apuntado. Cualquier duda, escríbeme por aquí.</string>
+    <string name="chat_seed_agency">Hola, Laura. El piso de Jinámar queda libre a principios de marzo. ¿Quieres que te enseñemos el piso esta semana?</string>
+    <string name="chat_typing">escribiendo…</string>
+    <string name="chat_you">Tú: %1$s</string>
+    <string name="chat_open_listing">Ver la vivienda</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_subtitle_rent">Buscando alquiler en Canarias</string>
+    <string name="profile_subtitle_buy">Buscando vivienda para comprar en Canarias</string>
+    <string name="profile_edit_name">Cambiar nombre</string>
+    <string name="profile_name_label">Tu nombre</string>
+    <string name="profile_plan_basic">Plan básico</string>
+    <string name="profile_plan_basic_body">Gratis para siempre: matching, favoritos y chat.</string>
+    <string name="profile_go_premium">Pasar a Premium · %1$s/mes</string>
+    <string name="premium_title">Homie Premium</string>
+    <string name="premium_price">%1$s al mes, IGIC incluido</string>
+    <string name="premium_b1">Alertas al instante de viviendas que encajan contigo</string>
+    <string name="premium_b2">Perfil destacado ante los propietarios</string>
+    <string name="premium_b3">Sello de solvencia verificada: tú aportas la nómina o el contrato y la revisa nuestro equipo, nunca una IA</string>
+    <string name="premium_try">Probar gratis 1 mes</string>
+    <string name="premium_active">Premium activo</string>
+    <string name="premium_active_body">Te avisamos al instante y tu perfil sale destacado.</string>
+    <string name="premium_cancel">Cancelar Premium</string>
+    <string name="premium_demo_note">Prototipo: no se realiza ningún cobro.</string>
+    <string name="profile_criteria">Tus requisitos</string>
+    <string name="profile_edit_criteria">Editar</string>
+    <string name="profile_alerts">Avisos de viviendas nuevas</string>
+    <string name="profile_alerts_daily">Un resumen al día</string>
+    <string name="profile_alerts_instant">Al instante (Premium)</string>
+    <string name="profile_fair_title">Cómo elegimos tus viviendas</string>
+    <string name="profile_fair_body">Solo usamos los requisitos que tú nos das: presupuesto, zona, con quién vives, accesibilidad, fianza y fecha. Nunca usamos origen, nacionalidad ni otros datos sensibles, y no puntuamos a las personas. Revisamos el algoritmo dos veces al año.</string>
+    <string name="profile_about">Sobre Homie</string>
+    <string name="profile_about_body">Homie es la casa que va a buscarte: conectamos de forma rápida, directa y transparente a quien busca vivienda en Canarias con propietarios e inmobiliarias verificados.</string>
+    <string name="profile_reset">Restablecer la demo</string>
+    <string name="profile_version">Versión %1$s · Prototipo</string>
+</resources>

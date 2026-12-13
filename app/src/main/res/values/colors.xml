@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Solo se usan fuera de Compose: fondo de la ventana y fondo del icono adaptativo (beige de la marca). -->
+    <color name="window_background">#FFFFFFFF</color>
+    <color name="launcher_background">#FFF5E6D1</color>
+</resources>
